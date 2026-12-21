@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>Shivam Duhala Collections</title>
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap');
+:root{
+  --gold:#c6a36a;--gold-deep:#98713c;--ink:#171613;--muted:#77736b;
+  --cream:#f7f4ee;--paper:#fffefa;--line:#e9e2d6;--dark:#171613;
+  --shadow:0 18px 55px rgba(30,24,15,.10)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:'DM Sans','Noto Sans Gujarati',sans-serif;font-size:15px}
+header{position:sticky;top:0;background:rgba(255,254,250,.92);
+  backdrop-filter:blur(18px);z-index:4;border-bottom:1px solid rgba(198,163,106,.22)}
+.nav{max-width:1180px;margin:auto;padding:17px 24px;display:flex;align-items:center;
+  justify-content:space-between;gap:18px}
+.brand{font:700 19px/1.25 'Playfair Display','Noto Sans Gujarati',serif;
+  letter-spacing:1.3px;color:var(--ink)}
+.brand small{display:block;color:var(--gold-deep);font:600 9px 'DM Sans',sans-serif;
+  letter-spacing:3.2px;margin-top:6px}
+nav{display:flex;gap:25px;align-items:center}
+nav a{color:#514c43;text-decoration:none;font-size:12px;font-weight:600;
+  letter-spacing:.5px;transition:color .2s}
+nav a:hover{color:var(--gold-deep)}
+button,.btn{cursor:pointer;border:1px solid var(--gold);border-radius:2px;
+  background:var(--gold);color:#171613;padding:14px 21px;font-weight:700;
+  font-size:11px;letter-spacing:1px;text-transform:uppercase;text-decoration:none;
+  display:inline-block;transition:transform .2s,background .2s,box-shadow .2s}
+button:hover,.btn:hover{background:#d7b77f;transform:translateY(-2px);
+  box-shadow:0 8px 22px rgba(152,113,60,.18)}
+.hero{position:relative;isolation:isolate;overflow:hidden;
+  background:linear-gradient(90deg,rgba(12,11,9,.88),rgba(12,11,9,.54) 52%,rgba(12,11,9,.16)),
+  url('https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1800&q=90') center/cover;
+  min-height:610px;display:flex;align-items:center;color:white}
+.hero:after{content:"";position:absolute;z-index:-1;inset:18px;border:1px solid rgba(226,194,139,.38);pointer-events:none}
+.wrap{max-width:1180px;margin:auto;padding-left:26px;padding-right:26px;width:100%}
+.hero .wrap{padding-top:92px;padding-bottom:92px}
+.kicker{color:#d9b77b;letter-spacing:3.5px;font-size:10px;font-weight:700;text-transform:uppercase}
+h1{font:600 clamp(43px,7vw,78px)/1.08 'Playfair Display','Noto Sans Gujarati',serif;
+  max-width:760px;margin:23px 0 18px;letter-spacing:-1.5px}
+.hero p{line-height:2;max-width:560px;color:#eee9df;font-size:15px}
+.outline{background:transparent;border:1px solid #e4c58f;color:#fff;margin-left:9px}
+.outline:hover{background:#fff;color:#171613}
+section{padding:88px 0}
+.heading{text-align:center;margin:0 auto 43px;max-width:680px}
+.heading small{color:var(--gold-deep);letter-spacing:3.5px;font-size:10px;font-weight:700}
+.heading h2{font:600 clamp(30px,4vw,43px)/1.2 'Playfair Display','Noto Sans Gujarati',serif;
+  margin:13px 0;color:var(--ink)}
+.heading p{color:var(--muted);line-height:1.9;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}
+.card{border:1px solid var(--line);background:#fff;overflow:hidden;
+  transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{width:100%;height:350px;object-fit:cover;display:block;background:#eee;
+  transition:transform .45s}
+.card:hover img{transform:scale(1.035)}
+.cardbody{padding:24px 23px 26px}
+.card h3{font:600 25px/1.25 'Playfair Display','Noto Sans Gujarati',serif;margin:11px 0}
+.card p{color:var(--muted);font-size:13px;line-height:1.85;min-height:48px}
+.price{font-weight:700;color:var(--gold-deep);margin:13px 0;font-size:14px}
+.about{background:var(--cream);position:relative}
+.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.about img{width:100%;height:470px;object-fit:cover;box-shadow:18px 18px 0 #e9dfce}
+.about h2{font:600 clamp(34px,4vw,46px)/1.2 'Playfair Display','Noto Sans Gujarati',serif;margin:17px 0}
+.about p{line-height:2.05;color:#666156;font-size:14px}
+.order{background:var(--dark);color:white;position:relative}
+.order .heading h2{color:white}
+.order .heading p{color:#c8c2b7}
+.form{max-width:790px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form input,.form select,.form textarea{width:100%;padding:16px 17px;background:#24231f;
+  color:#fff;border:1px solid #4a463d;border-radius:2px;font:13px 'DM Sans','Noto Sans Gujarati',sans-serif;
+  outline:none;transition:border .2s,background .2s}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--gold);background:#2a2822}
+.form input::placeholder,.form textarea::placeholder{color:#aaa397}
+.form textarea,.form button{grid-column:1/-1}
+.form textarea{min-height:115px;resize:vertical}
+.form button{margin-top:4px;background:var(--gold);padding:17px}
+.contact{text-align:center;background:var(--cream);line-height:2.1;color:#625d53}
+.contact strong{font:600 18px 'Playfair Display',serif;letter-spacing:1px;color:var(--ink)}
+.contact a{color:var(--gold-deep);font-weight:700;text-decoration:none}
+footer{text-align:center;background:#100f0d;color:#aaa397;padding:28px 18px;font-size:11px;letter-spacing:.5px}
+#editFab{position:fixed;right:18px;bottom:18px;z-index:8;border-radius:30px;
+  box-shadow:0 8px 26px #0003;padding:14px 20px}
+#editor{display:none;position:fixed;z-index:10;inset:0;background:rgba(0,0,0,.72);
+  overflow:auto;padding:18px;backdrop-filter:blur(5px)}
+.panel{background:var(--paper);max-width:760px;margin:20px auto;padding:27px;
+  border-radius:8px;box-shadow:0 18px 60px #0005}
+.paneltop{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.panel h2{font:600 28px 'Playfair Display','Noto Sans Gujarati',serif;margin:0}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.fields label{font-size:12px;color:#555;display:block;font-weight:600}
+.fields input,.fields textarea{width:100%;padding:12px;margin-top:6px;border:1px solid #d8d0c3;
+  border-radius:3px;font:13px 'DM Sans','Noto Sans Gujarati',sans-serif;background:#fff}
+.fields textarea{min-height:78px}
+.wide{grid-column:1/-1}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.secondary{background:#eee9df;color:#29251f;border-color:#ddd3c3}
+.note{font-size:12px;color:#777;line-height:1.8;margin-top:14px}
+@media(max-width:760px){
+  .nav{padding:14px 18px}.brand{font-size:16px}nav{display:none}
+  .hero{min-height:550px;background-position:58% center}
+  .hero .wrap{padding-top:76px;padding-bottom:76px}
+  h1{font-size:clamp(39px,11vw,58px);letter-spacing:-.8px}
+  .hero p{font-size:14px;line-height:1.9}
+  section{padding:66px 0}.wrap{padding-left:20px;padding-right:20px}
+  .cards{grid-template-columns:1fr;gap:18px}.card img{height:360px}
+  .cardbody{padding:21px}.aboutgrid{grid-template-columns:1fr;gap:36px}
+  .about img{height:320px;box-shadow:10px 10px 0 #e9dfce}
+  .form,.fields{grid-template-columns:1fr}
+  .form textarea,.form button,.wide{grid-column:1}
+  .panel{padding:20px;margin:8px auto}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+</style></head>
+<body>
+<header><div class="nav"><div class="brand" id="brand">SHIVAM DUHALA COLLECTIONS<small>SUIT · SHERWANI · STYLE</small></div>
+<nav><a href="#home">Home</a><a href="#collections">Collections</a><a href="#about">About</a><a href="#order">Order</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="kicker">The art of dressing well</div><h1 id="heroTitle">તમારા ખાસ દિવસ માટે ખાસ અંદાજ.</h1><p id="heroText">Premium suits અને elegant sherwanis — તમારા દરેક ખાસ પ્રસંગ માટે. તમારા સ્ટાઇલને આપો એક રોયલ ટચ.</p><a class="btn" href="#collections">Explore Collection</a><a class="btn outline" href="#order">Place an Order</a></div></section>
+<section id="collections"><div class="wrap"><div class="heading"><small>OUR SELECTION</small><h2>Explore Our Collections</h2><p>તમારા પ્રસંગ અને પસંદગી પ્રમાણે પસંદ કરો.</p></div><div class="cards" id="cards"></div></div></section>
+<section class="about" id="about"><div class="wrap aboutgrid"><img id="aboutImg" src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=1000&q=80" alt="Menswear"><div><div class="kicker">About our store</div><h2 id="aboutTitle">Style that speaks for you.</h2><p id="aboutText">Shivam Duhala Collections માં આપનું સ્વાગત છે. અહીં તમને Suit અને Sherwani માટે પસંદગીની ડિઝાઇન્સ મળશે. તમારી પસંદગી અને પ્રસંગ પ્રમાણે અમને ઓર્ડર મોકલો.</p></div></div></section>
+<section class="order" id="order"><div class="wrap"><div class="heading"><small>LET'S GET STARTED</small><h2>Place Your Order</h2><p>વિગતો ભરો અને WhatsApp પર ઓર્ડર મોકલો.</p></div>
+<form class="form" id="orderForm"><input id="custName" placeholder="તમારું નામ *" required><input id="custPhone" type="tel" placeholder="મોબાઇલ નંબર *" required><select id="product" required><option value="">કલેક્શન પસંદ કરો *</option><option>Suit</option><option>Sherwani</option><option>Occasion Wear</option></select><input id="size" placeholder="સાઇઝ / Custom measurement"><input id="needDate" placeholder="ક્યારે જોઈએ?"><input id="budget" placeholder="બજેટ"><textarea id="details" placeholder="ડિઝાઇન, રંગ અથવા અન્ય વિગતો..."></textarea><button type="submit">Send Order on WhatsApp →</button></form></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="heading"><small>GET IN TOUCH</small><h2>Contact Us</h2></div><strong id="contactName">SHIVAM DUHALA COLLECTIONS</strong><br><span id="address">પ્રથમ માળ, કોલેજ શોપિંગ સેન્ટર, આર્ટ્સ એન્ડ કોમર્સ કોલેજની બાજુમાં, વડનગર</span><br>WhatsApp: <a id="phoneLink" href="https://wa.me/919327503192">+91 93275 03192</a></div></section>
+</main><footer>© <span id="year"></span> SHIVAM DUHALA COLLECTIONS. All rights reserved.</footer>
+<button id="editFab" onclick="openEditor()">✎ Edit My Website</button>
+<div id="editor"><div class="panel"><div class="paneltop"><h2>Customize your website</h2><button class="secondary" onclick="closeEditor()">✕</button></div>
+<p class="note">અહીંથી નામ, લખાણ, પ્રોડક્ટના ફોટા, ભાવ, WhatsApp નંબર અને સરનામું બદલી શકો છો. Save દબાવ્યા પછી આ બ્રાઉઝરમાં ફેરફાર સાચવાશે.</p>
+<div class="fields">
+<label class="wide">દુકાનનું નામ<input id="eName"></label>
+<label class="wide">મુખ્ય હેડલાઇન<input id="eHeadline"></label>
+<label class="wide">મુખ્ય વર્ણન<textarea id="eHero"></textarea></label>
+<label class="wide">WhatsApp નંબર (દેશના કોડ સાથે, જેમ કે 919327503192)<input id="eWhatsapp"></label>
+<label class="wide">દુકાનનું સરનામું<textarea id="eAddress"></textarea></label>
+<label>About heading<input id="eAboutTitle"></label>
+<label class="wide">About લખાણ<textarea id="eAbout"></textarea></label>
+<label>પ્રોડક્ટ 1 નામ<input id="eP1"></label><label>પ્રોડક્ટ 1 ભાવ<input id="ePrice1" placeholder="જેમ કે ₹4,999 થી"></label>
+<label class="wide">પ્રોડક્ટ 1 ફોટો URL<input id="eImg1"></label><label class="wide">પ્રોડક્ટ 1 વર્ણન<textarea id="eDesc1"></textarea></label>
+<label>પ્રોડક્ટ 2 નામ<input id="eP2"></label><label>પ્રોડક્ટ 2 ભાવ<input id="ePrice2"></label>
+<label class="wide">પ્રોડક્ટ 2 ફોટો URL<input id="eImg2"></label><label class="wide">પ્રોડક્ટ 2 વર્ણન<textarea id="eDesc2"></textarea></label>
+<label>પ્રોડક્ટ 3 નામ<input id="eP3"></label><label>પ્રોડક્ટ 3 ભાવ<input id="ePrice3"></label>
+<label class="wide">પ્રોડક્ટ 3 ફોટો URL<input id="eImg3"></label><label class="wide">પ્રોડક્ટ 3 વર્ણન<textarea id="eDesc3"></textarea></label>
+<label class="wide">About ફોટો URL<input id="eAboutImg"></label>
+</div><div class="actions"><button onclick="saveSettings()">Save Changes</button><button class="secondary" onclick="resetSettings()">Reset Default</button><button class="secondary" onclick="closeEditor()">Close</button></div>
+<p class="note">મહત્વપૂર્ણ: આ સરળ આવૃત્તિમાં Save કરેલા ફેરફારો એ જ ફોન અને એ જ બ્રાઉઝરમાં રહેશે. વેબસાઇટ Live કર્યા પછી પણ બધા ગ્રાહકોને ફેરફાર બતાવવા માટે અપડેટેડ ફાઇલ ફરીથી હોસ્ટ કરવી પડશે. ફોટા માટે જાહેર image URL વાપરો.</p>
+</div></div>
+<script>
+const defaults={
+ name:"SHIVAM DUHALA COLLECTIONS",headline:"તમારા ખાસ દિવસ માટે ખાસ અંદાજ.",
+ hero:"Premium suits અને elegant sherwanis — તમારા દરેક ખાસ પ્રસંગ માટે. તમારા સ્ટાઇલને આપો એક રોયલ ટચ.",
+ whatsapp:"919327503192",address:"પ્રથમ માળ, કોલેજ શોપિંગ સેન્ટર, આર્ટ્સ એન્ડ કોમર્સ કોલેજની બાજુમાં, વડનગર",
+ aboutTitle:"Style that speaks for you.",about:"Shivam Duhala Collections માં આપનું સ્વાગત છે. અહીં તમને Suit અને Sherwani માટે પસંદગીની ડિઝાઇન્સ મળશે. તમારી પસંદગી અને પ્રસંગ પ્રમાણે અમને ઓર્ડર મોકલો.",
+ aboutImg:"https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=1000&q=80",
+ products:[
+ {name:"Premium Suits",price:"",img:"https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=900&q=85",desc:"Formal, party wear અને ખાસ પ્રસંગો માટે સ્ટાઇલિશ suits."},
+ {name:"Wedding Sherwanis",price:"",img:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=85",desc:"લગ્ન અને ખાસ પ્રસંગો માટે આકર્ષક traditional sherwanis."},
+ {name:"Occasion Wear",price:"",img:"https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?auto=format&fit=crop&w=900&q=85",desc:"તમારા ખાસ દિવસને અનુરૂપ પસંદગી અને સ્ટાઇલ."}
+ ]};
+let data;try{data={...defaults,...JSON.parse(localStorage.getItem("shivamStoreSettings")||"{}")};data.products=JSON.parse(localStorage.getItem("shivamStoreProducts")||"null")||defaults.products}catch(e){data=defaults}
+function render(){document.title=data.name;document.getElementById('brand').innerHTML=data.name+'<small>SUIT · SHERWANI · STYLE</small>';document.getElementById('contactName').textContent=data.name;document.getElementById('heroTitle').textContent=data.headline;document.getElementById('heroText').textContent=data.hero;document.getElementById('address').textContent=data.address;document.getElementById('aboutTitle').textContent=data.aboutTitle;document.getElementById('aboutText').textContent=data.about;document.getElementById('aboutImg').src=data.aboutImg;let n=(data.whatsapp||"").replace(/\D/g,"");document.getElementById('phoneLink').textContent="+"+n;document.getElementById('phoneLink').href="https://wa.me/"+n;
+document.getElementById('cards').innerHTML=data.products.map((p,i)=>`<article class="card"><img src="${safe(p.img)}" alt="${safe(p.name)}"><div class="cardbody"><div class="kicker">COLLECTION ${i+1}</div><h3>${safe(p.name)}</h3><p>${safe(p.desc)}</p>${p.price?`<div class="price">${safe(p.price)}</div>`:""}<a class="btn" href="#order" onclick="document.getElementById('product').value='${i===0?'Suit':i===1?'Sherwani':'Occasion Wear'}'">Enquire / Order</a></div></article>`).join('')}
+function safe(s){return String(s||"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function openEditor(){fillEditor();document.getElementById('editor').style.display='block'}function closeEditor(){document.getElementById('editor').style.display='none'}
+function set(id,val){document.getElementById(id).value=val||""}
+function fillEditor(){set('eName',data.name);set('eHeadline',data.headline);set('eHero',data.hero);set('eWhatsapp',data.whatsapp);set('eAddress',data.address);set('eAboutTitle',data.aboutTitle);set('eAbout',data.about);set('eAboutImg',data.aboutImg);data.products.forEach((p,i)=>{let n=i+1;set('eP'+n,p.name);set('ePrice'+n,p.price);set('eImg'+n,p.img);set('eDesc'+n,p.desc)})}
+function saveSettings(){data={name:val('eName'),headline:val('eHeadline'),hero:val('eHero'),whatsapp:val('eWhatsapp'),address:val('eAddress'),aboutTitle:val('eAboutTitle'),about:val('eAbout'),aboutImg:val('eAboutImg'),products:[1,2,3].map(i=>({name:val('eP'+i),price:val('ePrice'+i),img:val('eImg'+i),desc:val('eDesc'+i)}))};localStorage.setItem('shivamStoreSettings',JSON.stringify(data));localStorage.setItem('shivamStoreProducts',JSON.stringify(data.products));render();closeEditor();alert('તમારા ફેરફારો આ બ્રાઉઝરમાં સાચવાયા છે.')}
+function val(id){return document.getElementById(id).value.trim()}
+function resetSettings(){if(confirm('બધા ફેરફારો કાઢીને મૂળ ડિઝાઇન પાછી લાવવી છે?')){localStorage.removeItem('shivamStoreSettings');localStorage.removeItem('shivamStoreProducts');data=JSON.parse(JSON.stringify(defaults));render();fillEditor()}}
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();let wa=(data.whatsapp||"").replace(/\D/g,"");if(!wa){alert('Edit My Website માં WhatsApp નંબર ઉમેરો.');return}let msg=`નવો ઓર્ડર - ${data.name}\nનામ: ${val('custName')}\nગ્રાહક મોબાઇલ: ${val('custPhone')}\nકલેક્શન: ${val('product')}\nસાઇઝ: ${val('size')||'ઉલ્લેખ નથી'}\nજોઈતી તારીખ: ${val('needDate')||'ઉલ્લેખ નથી'}\nબજેટ: ${val('budget')||'ઉલ્લેખ નથી'}\nવિગતો: ${val('details')||'ઉલ્લેખ નથી'}`;window.open('https://wa.me/'+wa+'?text='+encodeURIComponent(msg),'_blank')});
+render();
+</script></body></html>
